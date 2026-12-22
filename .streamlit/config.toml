@@ -1,0 +1,12 @@
+# Streamlit settings for MyAssistent.
+
+[server]
+# Upload limit in MB (keep it equal to ASSISTANT_MAX_UPLOAD_MB in .env).
+maxUploadSize = 50
+
+[browser]
+# Privacy: do not send usage statistics to Streamlit.
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

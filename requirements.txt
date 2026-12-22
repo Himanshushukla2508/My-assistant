@@ -1,0 +1,18 @@
+# MyAssistent: Python packages.
+# Install with the setup script (setup.ps1 / setup.sh), which first installs
+# the small CPU-only build of PyTorch, then this file.
+
+# Core
+ollama>=0.5.0            # talks to the local Ollama app (chat, tools, structured output)
+pydantic>=2.6            # checks tool arguments and model answers
+SQLAlchemy>=2.0          # database (SQLite file)
+python-dotenv>=1.0       # reads settings from .env
+dateparser>=1.2          # understands dates like "25 Dec" (common phrases are handled in our code)
+
+# Module 1: documents (RAG)
+pypdf>=4.0               # reads PDF text
+chromadb>=0.5            # vector database, stored in data/chroma
+sentence-transformers>=3.0   # embedding model on the CPU (needs PyTorch)
+
+# User interface
+streamlit>=1.37

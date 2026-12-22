@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Your settings (may contain your name)
+.env
+
+# Your data: database, uploaded PDFs, vectors, logs
+data/*
+!data/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
