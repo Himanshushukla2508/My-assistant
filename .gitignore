@@ -21,3 +21,8 @@ logs/*
 .idea/
 .DS_Store
 Thumbs.db
+
+logs/
+.agents/
+.claude/
+.streamlit/secrets.toml
